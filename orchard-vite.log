@@ -1,0 +1,30 @@
+
+> farmers-market@1.0.0 dev
+> vite --host 127.0.0.1 --port 5190 --strictPort
+
+
+  [32m[1mVITE[22m v4.5.14[39m  [2mready in [0m[1m584[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5190[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh[22m[2m to show help[22m
+[2m8:23:43 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m8:23:45 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.jsx, /src/index.css[22m
+[2m8:23:46 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navbar.jsx, /src/index.css[22m
+[2m8:23:48 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/HeroSection.jsx, /src/index.css[22m
+[2m8:23:49 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/FeaturesSection.jsx, /src/index.css[22m
+[2m8:23:50 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ExpertsSection.jsx, /src/index.css[22m
+[2m8:24:19 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m8:24:21 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navbar.jsx, /src/index.css[22m
+[2m8:24:23 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/HeroSection.jsx, /src/index.css[22m
+[2m8:24:24 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/TestimonialsSection.jsx, /src/index.css[22m
+[2m8:24:26 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/FAQSection.jsx, /src/index.css[22m
+[2m8:34:25 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Community.jsx, /src/index.css[22m
+[2m8:34:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Community.jsx, /src/index.css[22m
+[2m8:39:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m8:42:29 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Community.jsx, /src/index.css[22m
+[2m8:45:35 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FarmerDashboard.jsx, /src/index.css[22m
+[2m8:45:35 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/FarmerDashboard.jsx, /src/index.css[22m
+[2m9:44:25 pm[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m9:44:26 pm[22m [36m[1m[vite][22m[39m server restarted.
+[2m9:47:20 pm[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m9:47:20 pm[22m [36m[1m[vite][22m[39m server restarted.

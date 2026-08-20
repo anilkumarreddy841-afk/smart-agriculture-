@@ -1,0 +1,12 @@
+{
+    "projects": {
+        "default": "farmers-market-efe7f"
+    },
+    "target": {
+        "default": {
+            "hosting": [
+                "farmers-market-efe7f"
+            ]
+        }
+    }
+}

@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply scroll-smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background font-body text-gray-900;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-heading;
+}
+
+/* Custom utilities */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary text-white rounded-lg font-semibold hover:bg-[#1B5E20] transition-all duration-300 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-[#FFB300] text-[#111827] rounded-lg font-semibold hover:bg-[#F59E0B] transition-all duration-300 active:scale-95;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/5 transition-all duration-300;
+  }
+
+  .card {
+    @apply bg-white border border-[#E5E7EB] text-[#111827] rounded-lg shadow-xl hover:shadow-card transition-all duration-300 p-7;
+  }
+
+  .card-glass {
+    @apply backdrop-blur-md bg-white/30 border border-white/20 rounded-lg p-6;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-heading font-bold text-[#1B4332] mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-[#34495E] mb-12;
+    
+  }
+}
+
+.home-page {
+  background: linear-gradient(135deg, #E8F5E9 0%, #F5F7F2 50%, #FFFFFF 100%);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E7D32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1b5e20;
+}
+
+/* Smooth transitions */
+* {
+  @apply transition-colors duration-200;
+}
